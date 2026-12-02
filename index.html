@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170d35">
+  <meta name="description" content="BookBeats — livros e músicas em uma experiência única.">
+  <title>BookBeats — A biblioteca da melodia</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="BookBeats início">
+      <span class="brand-mark">♫</span><span>Book<span class="brand-accent">Beats</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#explorar">Explorar</a><a href="#como-funciona">Como funciona</a>
+      <a href="#comunidade">Comunidade</a><a href="#premium">Premium</a>
+    </nav>
+    <a class="top-cta" href="#explorar">Descobrir livros <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-glow"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> SUA PRÓXIMA LEITURA TEM UMA TRILHA SONORA</div>
+        <h1>Leia histórias.<br><span>Sinta a música.</span></h1>
+        <p class="hero-text">No BookBeats, cada livro encontra seu próprio ritmo. Descubra histórias, crie trilhas sonoras e compartilhe experiências com leitores que sentem tudo em cada página.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#explorar">Explorar biblioteca <span>→</span></a>
+          <a class="button secondary" href="#como-funciona"><span class="play">▶</span> Conhecer o projeto</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>01</strong><span>livro + música</span></div><i></i>
+          <div><strong>∞</strong><span>novas combinações</span></div><i></i>
+          <div><strong>♡</strong><span>uma comunidade</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de livros e música">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="music-note note-one">♪</div><div class="music-note note-two">♫</div>
+        <div class="vinyl"><div class="vinyl-inner"><div class="vinyl-label">BB<br><small>side A</small></div></div></div>
+        <div class="book book-back"><span>BOOKBEATS</span><b>Entre<br>mundos</b><small>uma história, mil sons</small></div>
+        <div class="book book-front"><span>BOOKBEATS • PLAYLIST</span><b>O som<br>das páginas</b><small>volume 01 — descobrir</small><div class="cover-lines"></div></div>
+        <div class="floating-tag"><span>♫</span> trilha sonora encontrada</div>
+      </div>
+      <div class="scroll-cue">ROLE PARA DESCOBRIR <span>↓</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="como-funciona">
+      <div class="section-kicker">UMA NOVA FORMA DE LER</div>
+      <div class="intro-grid">
+        <h2>Tem histórias que<br>merecem <em>ser ouvidas.</em></h2>
+        <div><p>Imagine abrir um livro e encontrar uma música que traduz exatamente o que aquela cena faz você sentir. Essa é a proposta do BookBeats: aproximar literatura e música em um só lugar.</p><p class="muted">Mais do que uma biblioteca digital, um espaço para descobrir, criar e se conectar.</p></div>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">▤</div><span class="feature-number">01 / EXPLORE</span><h3>Encontre sua próxima história</h3><p>Pesquise livros, conheça novos gêneros e descubra leituras que combinam com você.</p></article>
+        <article class="feature-card featured"><div class="feature-icon">♫</div><span class="feature-number">02 / ESCUTE</span><h3>Uma trilha para cada leitura</h3><p>Explore playlists temáticas e músicas que acompanham o clima de cada história.</p></article>
+        <article class="feature-card"><div class="feature-icon">✧</div><span class="feature-number">03 / CONECTE-SE</span><h3>Compartilhe o que sentiu</h3><p>Participe de grupos, avaliações, desafios e conversas com outros leitores.</p></article>
+      </div>
+    </section>
+
+    <section class="discover section-wrap" id="explorar">
+      <div class="section-heading"><div><div class="section-kicker">ESCOLHA SEU PRÓXIMO CAPÍTULO</div><h2>Uma biblioteca<br><em>fora do comum.</em></h2></div><p>Histórias para ler no seu ritmo.<br>Músicas para sentir cada momento.</p></div>
+      <div class="filter-row" role="group" aria-label="Filtrar livros">
+        <button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="fantasia">Fantasia</button><button class="filter" data-filter="romance">Romance</button><button class="filter" data-filter="mistério">Mistério</button>
+      </div>
+      <div class="book-grid" id="bookGrid">
+        <article class="book-card" data-genre="fantasia"><div class="cover cover-1"><span>BOOKBEATS SELECTION</span><b>O reino<br>das estrelas</b><small>FANTASIA • PLAYLIST ÉPICA</small><i>✧</i></div><div class="book-meta"><div><h3>O reino das estrelas</h3><p>Fantasia ·  playlist cinematográfica</p></div><button class="save" aria-label="Favoritar livro">♡</button></div></article>
+        <article class="book-card" data-genre="romance"><div class="cover cover-2"><span>BOOKBEATS SELECTION</span><b>Cartas<br>de verão</b><small>ROMANCE • BOSSA NOVA</small><i>☼</i></div><div class="book-meta"><div><h3>Cartas de verão</h3><p>Romance · bossa nova</p></div><button class="save" aria-label="Favoritar livro">♡</button></div></article>
+        <article class="book-card" data-genre="mistério"><div class="cover cover-3"><span>BOOKBEATS SELECTION</span><b>O último<br>segredo</b><small>MISTÉRIO • DARK AMBIENT</small><i>◒</i></div><div class="book-meta"><div><h3>O último segredo</h3><p>Suspense · dark ambient</p></div><button class="save" aria-label="Favoritar livro">♡</button></div></article>
+        <article class="book-card" data-genre="fantasia"><div class="cover cover-4"><span>BOOKBEATS SELECTION</span><b>Jardim<br>de sonhos</b><small>FANTASIA • INDIE FOLK</small><i>❋</i></div><div class="book-meta"><div><h3>Jardim de sonhos</h3><p>Fantasia · indie folk</p></div><button class="save" aria-label="Favoritar livro">♡</button></div></article>
+      </div>
+      <p class="demo-note">* Títulos e capas ilustrativas para demonstração da interface.</p>
+    </section>
+
+    <section class="playlist-band">
+      <div class="sound-wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="playlist-content"><div class="section-kicker">DÊ O PLAY NA IMAGINAÇÃO</div><h2>Cada página tem<br>um <em>som.</em></h2><p>Do romance tranquilo à aventura épica: encontre a atmosfera perfeita para acompanhar sua leitura.</p><a href="#explorar" class="text-link">Encontrar minha trilha <span>↗</span></a></div>
+      <div class="now-playing"><div class="album-art">♫</div><div class="track-info"><small>BOOKBEATS MIX • 01</small><strong>Uma noite entre páginas</strong><span>Playlist para ler e sonhar</span></div><div class="equalizer"><i></i><i></i><i></i><i></i><i></i></div><div class="track-progress"><span></span></div><div class="track-time">02:18 <b>04:32</b></div></div>
+    </section>
+
+    <section class="community section-wrap" id="comunidade">
+      <div class="community-copy"><div class="section-kicker">LEITURA TAMBÉM É CONEXÃO</div><h2>Histórias ficam<br>melhores <em>juntas.</em></h2><p>Encontre pessoas que amam os mesmos universos que você. Crie grupos temáticos, compartilhe avaliações, participe de desafios e conquiste selos pelo caminho.</p><a class="button secondary" href="#premium">Conhecer a experiência <span>→</span></a></div>
+      <div class="community-panel"><div class="panel-top"><span>✦ COMUNIDADE BOOKBEATS</span><span class="online-dot">● AO VIVO</span></div><div class="group-item"><div class="group-avatar purple">✧</div><div><b>Romance com Bossa Nova</b><small>Uma leitura leve, uma música boa.</small></div><span>♡ 248</span></div><div class="group-item"><div class="group-avatar pink">☾</div><div><b>Fantasia & trilhas épicas</b><small>Para quem vive em outros mundos.</small></div><span>♡ 192</span></div><div class="group-item"><div class="group-avatar blue">⌁</div><div><b>Suspense em silêncio</b><small>Teorias, pistas e páginas viradas.</small></div><span>♡ 116</span></div><div class="challenge"><div><small>DESAFIO DA SEMANA</small><b>Leia um capítulo ao som de uma nova descoberta.</b></div><div class="challenge-badge">✦<small>SELO</small></div></div></div>
+    </section>
+
+    <section class="premium section-wrap" id="premium">
+      <div class="premium-card"><div class="premium-glow"></div><div class="premium-copy"><div class="section-kicker">PARA QUEM QUER IR ALÉM</div><h2>Seu universo.<br><em>Suas regras.</em></h2><p>Com o BookBeats Premium, a experiência ganha ainda mais possibilidades de personalização e descoberta.</p><ul><li>✦ Um livro selecionado por mês</li><li>✦ Categorias extras na plataforma</li><li>✦ Símbolos exclusivos para seu perfil</li><li>✦ Mais formas de personalizar sua biblioteca</li></ul><div class="price">R$ 9,90 <small>/ mês</small></div><span class="price-note">Valor ilustrativo definido na proposta do projeto.</span></div><div class="premium-art"><div class="premium-disc">BB<span>PREMIUM</span></div><div class="premium-crown">✧</div><div class="premium-caption">A EXPERIÊNCIA COMPLETA</div></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">♫</span><span>Book<span class="brand-accent">Beats</span></span></a><p>Livros, músicas e conexões em um só lugar.</p><div class="footer-bottom"><span>© 2026 BookBeats. Projeto acadêmico.</span><span>Feito para quem sente cada página.</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
